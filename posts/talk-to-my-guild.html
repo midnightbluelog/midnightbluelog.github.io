@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I just wanted to talk to my guild · midnightblue</title>
+  <meta name="description" content="My old MMO server went Spanish, so I built a live chat translator that only looks at the screen and never touches the game.">
+  <meta property="og:title" content="I just wanted to talk to my guild">
+  <meta property="og:description" content="A live chat translator for an old MMO, built without touching the game.">
+  <meta property="og:image" content="https://midnightbluelog.github.io/posts/img/post-03-desert.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/moon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/"><img src="/moon.svg" alt="">midnightblue</a>
+      <nav class="nav">
+        <a href="../">home</a>
+        <a href="../about.html">about</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <header class="post-header">
+      <h1>I just wanted to talk to my guild</h1>
+      <p class="subtitle">a live chat translator for an old MMO, without touching the game</p>
+      <div class="meta"><span class="idx">003</span> · 12 dec 2026 · 4 min read · midnightblue</div>
+    </header>
+
+    <article class="post">
+      <figure class="post-photo"><img src="img/post-03-desert.jpg" alt="My character on a mount in the game's red desert, with the chat box in the bottom left" width="960" height="540"></figure>
+
+      <p>I went back to an old MMO I used to play, mostly for the nostalgia. Old game, old server, pretty much everyone is high level.</p>
+      <p>I didn't notice the language at first. Then I did. The server is mostly Spanish now, and I don't speak Spanish. People were still nice to me, even though we couldn't really talk.</p>
+      <p>Then I joined a guild. Boss events, people helping each other, everyone super friendly.</p>
+      <p>I just wanted to talk to them.</p>
+      <p>Copy-pasting every line into Google Translate while playing wasn't going to work. So I built something for it.</p>
+
+      <h2>it doesn't touch the game</h2>
+      <p>A lot of game tools read the game's memory or hook into it. That's how accounts get banned, and I wasn't risking mine.</p>
+      <p>Mine only looks at the screen. It reads the chat like a screenshot would and shows it translated on a see-through overlay on top of the game. It doesn't read memory, doesn't inject anything, and doesn't type for me.</p>
+
+      <h2>screenshots were fine, the real game wasn't</h2>
+      <p>I tested it on saved screenshots first and it worked. Then I ran it in the actual game and it fell apart.</p>
+      <p>The red desert turned the chat into hollow letters. Flowers on the ground got read as words. Once it even translated the title of the window I alt-tabbed to. My exact words at the time: "still a random bunch of white writing bullshit".</p>
+      <p>What fixed it was noticing that every chat channel has its own exact colour. Guild is green, World is yellow, whispers are pink. So now it only reads text in those colours. The floor, the flowers and the sky get ignored, and it knows which channel a message is from without reading the tag.</p>
+      <figure class="post-photo"><img src="img/post-03-colours.png" alt="Top: the game chat over the red desert. Bottom: the same chat after keeping only the channel colours, on a dark background" width="780" height="340"><figcaption>top: the chat over the desert. bottom: what it reads after keeping only the channel colours. (other players' names blurred)</figcaption></figure>
+
+      <h2>party became fiesta</h2>
+      <p>Someone wrote "party" in chat, meaning a group. Google translated it to "fiesta".</p>
+      <p>It was hilarious. We even talked about it in the guild lol.</p>
+      <p>Google doesn't know gamer talk. So I gave it the lingo: pt, dg, wts, kkkk, prices like 3.5k, c/u means "each". Player names never get translated either, because a guy called Rey kept turning into "King".</p>
+
+      <h2>the chat doesn't take paste</h2>
+      <p>The plan for replying: I write in English, it translates, I paste it in.</p>
+      <p>Then I found out the game's chat box doesn't accept paste at all.</p>
+      <p>Auto-typing would fix that, but that's a macro, and macros get you banned. So the overlay just shows the translation big and pinned under "TYPE THIS:", and I type it myself. Slower, but my account stays safe.</p>
+
+      <h2>where it's at</h2>
+      <p>There are 35 automated checks running on real screenshots from the game, so the bugs I already fixed stay fixed.</p>
+      <p>Next I'm turning it into <strong>Common Tongue</strong>: the same thing for any MMO, open source, simple enough to set up in under a minute.</p>
+      <p>I stopped working on it for about 10 days. Busy with life. I need to refocus again, so I'm starting with this post.</p>
+      <p class="signoff">midnightblue</p>
+    </article>
+
+    <section class="comments">
+      <h2>comments</h2>
+      <p class="comments-note">Sign in with GitHub to comment. Honest takes welcome.</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="midnightbluelog/midnightbluelog.github.io"
+        data-repo-id="R_kgDOVvtqlw"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOVvtql84DLTtb"
+        data-mapping="pathname"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="transparent_dark"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+      </script>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">// written by a human, built with AI · midnightblue · tunisia</div>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aa273191af884fa4ae0877963c84672e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
